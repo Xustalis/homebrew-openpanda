@@ -2,27 +2,27 @@ class Openpanda < Formula
   desc "Personal adaptive node-based distributed assistant (agent-of-agents)"
   homepage "https://github.com/Xustalis/OpenPanda"
   license "AGPL-3.0-or-later"
-  version "0.2.0"
+  version "0.2.1"
 
   depends_on "python@3.12"
 
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/Xustalis/OpenPanda/releases/download/v#{version}/panda-#{version}-darwin-arm64.tar.gz"
-      sha256 "277781874593f1f59a225487dc0a7e95f2224b245c9c5e531404cc1cd4781493"
+      sha256 "d6ab054b77f010a92b82bd922bb42f86c8c45ffc391b2bd8bd347ef1691ee100"
     else
       url "https://github.com/Xustalis/OpenPanda/releases/download/v#{version}/panda-#{version}-darwin-amd64.tar.gz"
-      sha256 "0a981d5698cd0a8bd4e4cd2cbd254955e4e305786dcd888a63a0fdd9bf0de675"
+      sha256 "845eb1599b35261991cf6658d160480563043e9bbc6995486460ee7effeebc38"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
       url "https://github.com/Xustalis/OpenPanda/releases/download/v#{version}/panda-#{version}-linux-arm64.tar.gz"
-      sha256 "a3f4077afc8f5d2f1981389e815c1faafcfc486a9cefa1fe2ec08bc9b66297ee"
+      sha256 "8421e5e7cf8e0fe5351eacf9ae54d2019fd3ec3b6e1b4eea124ff88c63c8f101"
     else
       url "https://github.com/Xustalis/OpenPanda/releases/download/v#{version}/panda-#{version}-linux-amd64.tar.gz"
-      sha256 "de5e8956c5e08f8018e7f6a1d9c642da4ba1c0e975ffa60dca600ff8b393cb7f"
+      sha256 "8bf692fe0c7235dcfd50a595a75bfab8ccbb0b34b3445d41269c72c547d91320"
     end
   end
 
